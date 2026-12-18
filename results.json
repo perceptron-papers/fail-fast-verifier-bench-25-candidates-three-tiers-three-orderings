@@ -1,0 +1,80 @@
+{
+  "sandbox_id": "sb-dc75318cbb9436fb98e7b0",
+  "create_wall_s": 1.352,
+  "model_calls": 0,
+  "exec_wall_s": 9.307,
+  "exec_rc": 0,
+  "bench": {
+    "candidates": 25,
+    "orders": 100000,
+    "prices_repriced": 300000,
+    "strategies": {
+      "run_all": {
+        "rounds_s": [
+          0.6184,
+          0.5593,
+          0.5602,
+          0.5598,
+          0.5579
+        ],
+        "median_s": 0.5598,
+        "tier_runs_per_round": {
+          "smoke": 25,
+          "property": 25,
+          "integration": 25
+        },
+        "passed": [
+          "good_0",
+          "good_1",
+          "good_2",
+          "good_3"
+        ]
+      },
+      "fail_fast_cheap_first": {
+        "rounds_s": [
+          0.1696,
+          0.1708,
+          0.173,
+          0.1711,
+          0.1721
+        ],
+        "median_s": 0.1711,
+        "tier_runs_per_round": {
+          "smoke": 25,
+          "property": 13,
+          "integration": 7
+        },
+        "passed": [
+          "good_0",
+          "good_1",
+          "good_2",
+          "good_3"
+        ]
+      },
+      "fail_fast_expensive_first": {
+        "rounds_s": [
+          0.5559,
+          0.5878,
+          0.5557,
+          0.5329,
+          0.5356
+        ],
+        "median_s": 0.5557,
+        "tier_runs_per_round": {
+          "smoke": 4,
+          "property": 9,
+          "integration": 25
+        },
+        "passed": [
+          "good_0",
+          "good_1",
+          "good_2",
+          "good_3"
+        ]
+      }
+    },
+    "verdicts_agree": true
+  },
+  "terminate_wall_s": 0.807,
+  "modeled_cost_usd": 0.000155
+}
